@@ -15,18 +15,25 @@
 #' @param line_types A character vector specifying the line types for the density lines. Default is solid.
 #' @return A ggplot object visualizing the density of utilities for the specified EQ5D versions and other instruments value sets.
 #' @examples
-#' dim.names.3L <- c("mobility", "selfcare", "activity", "pain", "anxiety")
-#' cdta$EQ5D3L <- eq5dsuite::eq5d3l(x = cdta, 
-#'                                 country = "US", 
-#'                                 dim.names = dim.names.3L)
-#' dim.names.5L <- c("mobility5L", "selfcare5L", "activity5L", "pain5L", "anxiety5L")
-#' cdta$EQ5D5L <- eq5dsuite::eq5d5l(x = cdta, 
-#'                                 country = "US", 
-#'                                 dim.names = dim.names.5L)
-#' cdta$EQXW <- eq5dsuite::eqxw(x = cdta, 
-#'                             country = "US", 
-#'                             dim.names = dim.names.5L)
-#' density_plot_empirical(df = cdta, utility_columns = c("EQ5D3L", "EQ5D5L", "EQXW"))
+#' cdta$EQ5D3L <- eq5dsuite::eq5d3l(
+#'   x = cdta, 
+#'   country = "US", 
+#'   dim.names = c("mobility", "selfcare", "activity", "pain", "anxiety")
+#' )
+#' cdta$EQ5D5L <- eq5dsuite::eq5d5l(
+#'   x = cdta, 
+#'   country = "US", 
+#'   dim.names = c("mobility5L", "selfcare5L", "activity5L", "pain5L", "anxiety5L")
+#' )
+#' cdta$EQXW <- eq5dsuite::eqxw(
+#'   x = cdta, 
+#'   country = "US", 
+#'   dim.names = c("mobility5L", "selfcare5L", "activity5L", "pain5L", "anxiety5L")
+#' )
+#' density_plot_empirical(
+#'   df = cdta, 
+#'   utility_columns = c("EQ5D3L", "EQ5D5L", "EQXW")
+#' )
 #' @export
 
 density_plot_empirical <- function(df, 
@@ -842,7 +849,7 @@ density_plot_empirical <- function(df,
 #' @param alpha_2 A numeric value between 0 and 1 to define the transparency of the confidence interval range. Default is 0.05.
 #' @param linetype_1 A numeric value between 0 and 1 to define the line type of the interquartile range. Default is 1 "solid".
 #' @param linetype_2 A numeric value between 0 and 1 to define the line type of the confidence interval range. Default 2 "dashed".
-#' @param color_palette A character vector specifying the color palette for the plot. Default is c("#8dd3c7", "#bebada", "#80b1d3", "#fb8072", "#ffff67", "#fdb462", "#b3de69", "#fccde5", "#d9d9d9", "#bc80bd").
+#' @param color_palette A character vector specifying the color palette for the plot.
 #' @param interpretation_quartiles A numeric vector of values between 0 and 1 to define the quantile ranges for the figure interpretation. Default is c(0, 0.25, 0.5, 0.75, 1)
 #' @param elevation_threshold A numeric value specifying the threshold for elevation differences. Default is 0.05.
 #' @param elevation_threshold A numeric value specifying the threshold for elevation differences. Default is 0.05.

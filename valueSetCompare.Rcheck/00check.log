@@ -11,7 +11,7 @@
 * checking extension type ... Package
 * this is package 'valueSetCompare' version '1.0.1'
 * package encoding: UTF-8
-* checking CRAN incoming feasibility ... [22s] Note_to_CRAN_maintainers
+* checking CRAN incoming feasibility ... [21s] Note_to_CRAN_maintainers
 Maintainer: 'Kim Rand <krand@mathsinhealth.com>'
 * checking package namespace information ... OK
 * checking package dependencies ... OK
@@ -59,7 +59,7 @@ Files 'README.md' or 'NEWS.md' cannot be checked without 'pandoc' being installe
 * checking LazyData ... OK
 * checking data for ASCII and uncompressed saves ... OK
 * checking examples ... OK
-* checking examples with --run-donttest ... [82s] OK
+* checking examples with --run-donttest ... [84s] OK
 * checking PDF version of manual ... OK
 * checking HTML version of manual ... OK
 * checking for non-standard things in the check directory ... OK

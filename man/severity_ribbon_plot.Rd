@@ -83,7 +83,7 @@ severity_ribbon_plot(
 
 \item{slope_threshold}{A numeric value specifying the threshold for slope differences. Default is 0.02.}
 
-\item{color_palette}{A character vector specifying the color palette for the plot. Default is c("#8dd3c7", "#bebada", "#80b1d3", "#fb8072", "#ffff67", "#fdb462", "#b3de69", "#fccde5", "#d9d9d9", "#bc80bd").}
+\item{color_palette}{A character vector specifying the color palette for the plot.}
 
 \item{weighted_statistics}{An optional data frame of pre-computed weighted statistics. Default is NULL.}
 }

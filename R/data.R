@@ -15,7 +15,7 @@
 #'       \item Other
 #'       \item Students
 #'     }}
-#'   \item{\code{studyID}}{integer Identification of the origical study}
+#'   \item{\code{studyID}}{integer Identification of the original study}
 #'   \item{\code{profile3L}}{integer EQ-5D-3L Health state}
 #'   \item{\code{profile5L}}{integer EQ-5D-5L Health state}
 #'   \item{\code{respID}}{integer Participant's ID in the original study}
@@ -28,7 +28,7 @@
 #'   \item{\code{activity}}{integer EQ-5D-3L Usual activities dimension}
 #'   \item{\code{pain}}{integer EQ-5D-3L Pain/discomfort dimension}
 #'   \item{\code{anxiety}}{integer EQ-5D-3L Anxiety/depression dimension}
-#'   \item{\code{VAS}}{integer Value of the VAS scale measurememnt}
+#'   \item{\code{VAS}}{integer Value of the VAS scale measurement}
 #'   \item{\code{mobility5L}}{integer EQ-5D-5L Mobility dimension}
 #'   \item{\code{selfcare5L}}{integer EQ-5D-5L Self-Care dimension}
 #'   \item{\code{activity5L}}{integer EQ-5D-5L Usual activities dimension}

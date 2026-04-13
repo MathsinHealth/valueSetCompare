@@ -271,7 +271,7 @@ $`EQXW (ES)`
 > cleanEx()
 > options(digits = 7L)
 > base::cat("Time elapsed: ", proc.time() - base::get("ptime", pos = 'CheckExEnv'),"\n")
-Time elapsed:  72.8 8.14 81.72 NA NA 
+Time elapsed:  71.11 12.25 83.9 NA NA 
 > grDevices::dev.off()
 null device 
           1 
